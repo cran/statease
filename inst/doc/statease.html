@@ -12,7 +12,7 @@
 
 <meta name="author" content="Uwakmfon Paul" />
 
-<meta name="date" content="2026-08-20" />
+<meta name="date" content="2026-12-12" />
 
 <title>Introduction to statease</title>
 
@@ -341,7 +341,7 @@ code > span.er { color: #a61717; background-color: #e3d2d2; }
 
 <h1 class="title toc-ignore">Introduction to statease</h1>
 <h4 class="author">Uwakmfon Paul</h4>
-<h4 class="date">2026-08-20</h4>
+<h4 class="date">2026-12-12</h4>
 
 
 
@@ -460,20 +460,21 @@ normality check.</p>
 <span id="cb5-22"><a href="#cb5-22" tabindex="-1"></a><span class="co">#&gt;     Normality (x)         : PASSED   (Shapiro-Wilk p = 0.050)</span></span>
 <span id="cb5-23"><a href="#cb5-23" tabindex="-1"></a><span class="co">#&gt;     Normality (y)         : PASSED   (Shapiro-Wilk p = 0.156)</span></span>
 <span id="cb5-24"><a href="#cb5-24" tabindex="-1"></a><span class="co">#&gt;     Equal variances       : PASSED   (F-test p = 0.937)</span></span>
-<span id="cb5-25"><a href="#cb5-25" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb5-26"><a href="#cb5-26" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb5-27"><a href="#cb5-27" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb5-28"><a href="#cb5-28" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb5-29"><a href="#cb5-29" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb5-30"><a href="#cb5-30" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb5-31"><a href="#cb5-31" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb5-32"><a href="#cb5-32" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb5-33"><a href="#cb5-33" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb5-34"><a href="#cb5-34" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.979 &gt; alpha 0.05).</span></span>
-<span id="cb5-35"><a href="#cb5-35" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.13 vs 72.07).</span></span>
-<span id="cb5-36"><a href="#cb5-36" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.006).</span></span>
-<span id="cb5-37"><a href="#cb5-37" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between -4.964 and 5.097.</span></span>
-<span id="cb5-38"><a href="#cb5-38" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb5-25"><a href="#cb5-25" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)  : </span><span class="al">NOTE</span><span class="co">     (1 of 90 values outside 1.5 x IQR (y: 1); inspect these values before relying on the result)</span></span>
+<span id="cb5-26"><a href="#cb5-26" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb5-27"><a href="#cb5-27" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb5-28"><a href="#cb5-28" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb5-29"><a href="#cb5-29" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb5-30"><a href="#cb5-30" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb5-31"><a href="#cb5-31" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb5-32"><a href="#cb5-32" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb5-33"><a href="#cb5-33" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb5-34"><a href="#cb5-34" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb5-35"><a href="#cb5-35" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.979 &gt; alpha 0.05).</span></span>
+<span id="cb5-36"><a href="#cb5-36" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.13 vs 72.07).</span></span>
+<span id="cb5-37"><a href="#cb5-37" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.006).</span></span>
+<span id="cb5-38"><a href="#cb5-38" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between -4.964 and 5.097.</span></span>
+<span id="cb5-39"><a href="#cb5-39" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 </div>
 <div id="one-sample-t-test" class="section level3">
 <h3>One-Sample T-Test</h3>
@@ -499,20 +500,21 @@ normality check.</p>
 <span id="cb6-18"><a href="#cb6-18" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb6-19"><a href="#cb6-19" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
 <span id="cb6-20"><a href="#cb6-20" tabindex="-1"></a><span class="co">#&gt;     Normality (x)         : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.005, may not be normal)</span></span>
-<span id="cb6-21"><a href="#cb6-21" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb6-22"><a href="#cb6-22" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb6-23"><a href="#cb6-23" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb6-24"><a href="#cb6-24" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb6-25"><a href="#cb6-25" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb6-26"><a href="#cb6-26" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb6-27"><a href="#cb6-27" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb6-28"><a href="#cb6-28" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb6-29"><a href="#cb6-29" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb6-30"><a href="#cb6-30" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.099 &gt; alpha 0.05).</span></span>
-<span id="cb6-31"><a href="#cb6-31" tabindex="-1"></a><span class="co">#&gt;   Sample mean was 72.10 vs hypothesised 70.00.</span></span>
-<span id="cb6-32"><a href="#cb6-32" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.176).</span></span>
-<span id="cb6-33"><a href="#cb6-33" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between 69.599 and 74.601.</span></span>
-<span id="cb6-34"><a href="#cb6-34" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb6-21"><a href="#cb6-21" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)  : </span><span class="al">NOTE</span><span class="co">     (1 of 90 values outside 1.5 x IQR; inspect these values before relying on the result)</span></span>
+<span id="cb6-22"><a href="#cb6-22" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb6-23"><a href="#cb6-23" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb6-24"><a href="#cb6-24" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb6-25"><a href="#cb6-25" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb6-26"><a href="#cb6-26" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb6-27"><a href="#cb6-27" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb6-28"><a href="#cb6-28" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb6-29"><a href="#cb6-29" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb6-30"><a href="#cb6-30" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb6-31"><a href="#cb6-31" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.099 &gt; alpha 0.05).</span></span>
+<span id="cb6-32"><a href="#cb6-32" tabindex="-1"></a><span class="co">#&gt;   Sample mean was 72.10 vs hypothesised 70.00.</span></span>
+<span id="cb6-33"><a href="#cb6-33" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.176).</span></span>
+<span id="cb6-34"><a href="#cb6-34" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between 69.599 and 74.601.</span></span>
+<span id="cb6-35"><a href="#cb6-35" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 </div>
 <div id="paired-t-test" class="section level3">
 <h3>Paired T-Test</h3>
@@ -539,20 +541,21 @@ normality check.</p>
 <span id="cb7-20"><a href="#cb7-20" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
 <span id="cb7-21"><a href="#cb7-21" tabindex="-1"></a><span class="co">#&gt;     Normality (x)         : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.005, may not be normal)</span></span>
 <span id="cb7-22"><a href="#cb7-22" tabindex="-1"></a><span class="co">#&gt;     Normality (y)         : PASSED   (Shapiro-Wilk p = 0.282)</span></span>
-<span id="cb7-23"><a href="#cb7-23" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb7-24"><a href="#cb7-24" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb7-25"><a href="#cb7-25" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb7-26"><a href="#cb7-26" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb7-27"><a href="#cb7-27" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb7-28"><a href="#cb7-28" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb7-29"><a href="#cb7-29" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb7-30"><a href="#cb7-30" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb7-31"><a href="#cb7-31" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb7-32"><a href="#cb7-32" tabindex="-1"></a><span class="co">#&gt;   The result is statistically significant (p = 0.000 &lt; alpha 0.05).</span></span>
-<span id="cb7-33"><a href="#cb7-33" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.10 vs 55.67).</span></span>
-<span id="cb7-34"><a href="#cb7-34" tabindex="-1"></a><span class="co">#&gt;   Effect size is large (d = 1.085).</span></span>
-<span id="cb7-35"><a href="#cb7-35" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between 13.262 and 19.605.</span></span>
-<span id="cb7-36"><a href="#cb7-36" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb7-23"><a href="#cb7-23" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)  : </span><span class="al">NOTE</span><span class="co">     (5 of 90 values outside 1.5 x IQR; inspect these values before relying on the result)</span></span>
+<span id="cb7-24"><a href="#cb7-24" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb7-25"><a href="#cb7-25" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb7-26"><a href="#cb7-26" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb7-27"><a href="#cb7-27" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb7-28"><a href="#cb7-28" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb7-29"><a href="#cb7-29" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb7-30"><a href="#cb7-30" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb7-31"><a href="#cb7-31" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb7-32"><a href="#cb7-32" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb7-33"><a href="#cb7-33" tabindex="-1"></a><span class="co">#&gt;   The result is statistically significant (p = 0.000 &lt; alpha 0.05).</span></span>
+<span id="cb7-34"><a href="#cb7-34" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.10 vs 55.67).</span></span>
+<span id="cb7-35"><a href="#cb7-35" tabindex="-1"></a><span class="co">#&gt;   Effect size is large (d = 1.085).</span></span>
+<span id="cb7-36"><a href="#cb7-36" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between 13.262 and 19.605.</span></span>
+<span id="cb7-37"><a href="#cb7-37" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 </div>
@@ -584,30 +587,31 @@ normality check.</p>
 <span id="cb8-23"><a href="#cb8-23" tabindex="-1"></a><span class="co">#&gt;     Normality (Group: Online): PASSED   (Shapiro-Wilk p = 0.074)</span></span>
 <span id="cb8-24"><a href="#cb8-24" tabindex="-1"></a><span class="co">#&gt;     Normality (Group: Traditional): PASSED   (Shapiro-Wilk p = 0.340)</span></span>
 <span id="cb8-25"><a href="#cb8-25" tabindex="-1"></a><span class="co">#&gt;     Equal variances         : </span><span class="al">WARNING</span><span class="co">  (Bartlett&#39;s p = 0.042 (unequal variances))</span></span>
-<span id="cb8-26"><a href="#cb8-26" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb8-27"><a href="#cb8-27" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb8-28"><a href="#cb8-28" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb8-29"><a href="#cb8-29" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb8-30"><a href="#cb8-30" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb8-31"><a href="#cb8-31" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb8-32"><a href="#cb8-32" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb8-33"><a href="#cb8-33" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb8-34"><a href="#cb8-34" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb8-35"><a href="#cb8-35" tabindex="-1"></a><span class="co">#&gt;   The overall ANOVA result is statistically significant (p = 0.0000 &lt; alpha 0.05).</span></span>
-<span id="cb8-36"><a href="#cb8-36" tabindex="-1"></a><span class="co">#&gt;   Group differences explain 24.7% of variance</span></span>
-<span id="cb8-37"><a href="#cb8-37" tabindex="-1"></a><span class="co">#&gt;   (eta^2 = 0.2470, large effect).</span></span>
-<span id="cb8-38"><a href="#cb8-38" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: Bartlett&#39;s test suggests unequal variances (p = 0.0421).</span></span>
-<span id="cb8-39"><a href="#cb8-39" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb8-40"><a href="#cb8-40" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD --------------------------------------------</span></span>
-<span id="cb8-41"><a href="#cb8-41" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid</span></span>
-<span id="cb8-42"><a href="#cb8-42" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -9.133  |  p adj = 0.0031  |  [significant]</span></span>
-<span id="cb8-43"><a href="#cb8-43" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid</span></span>
-<span id="cb8-44"><a href="#cb8-44" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -14.267  |  p adj = 0.0000  |  [significant]</span></span>
-<span id="cb8-45"><a href="#cb8-45" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online</span></span>
-<span id="cb8-46"><a href="#cb8-46" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -5.133  |  p adj = 0.1456  |  [not significant]</span></span>
-<span id="cb8-47"><a href="#cb8-47" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb8-48"><a href="#cb8-48" tabindex="-1"></a><span class="co">#&gt;   Note: Tukey HSD controls for family-wise error rate.</span></span>
-<span id="cb8-49"><a href="#cb8-49" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb8-26"><a href="#cb8-26" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)    : </span><span class="al">NOTE</span><span class="co">     (2 of 90 values outside 1.5 x IQR (Online: 1, Traditional: 1); inspect these values before relying on the result)</span></span>
+<span id="cb8-27"><a href="#cb8-27" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb8-28"><a href="#cb8-28" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb8-29"><a href="#cb8-29" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb8-30"><a href="#cb8-30" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb8-31"><a href="#cb8-31" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb8-32"><a href="#cb8-32" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb8-33"><a href="#cb8-33" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb8-34"><a href="#cb8-34" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb8-35"><a href="#cb8-35" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb8-36"><a href="#cb8-36" tabindex="-1"></a><span class="co">#&gt;   The overall ANOVA result is statistically significant (p = 0.0000 &lt; alpha 0.05).</span></span>
+<span id="cb8-37"><a href="#cb8-37" tabindex="-1"></a><span class="co">#&gt;   Group differences explain 24.7% of variance</span></span>
+<span id="cb8-38"><a href="#cb8-38" tabindex="-1"></a><span class="co">#&gt;   (eta^2 = 0.2470, large effect).</span></span>
+<span id="cb8-39"><a href="#cb8-39" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: Bartlett&#39;s test suggests unequal variances (p = 0.0421).</span></span>
+<span id="cb8-40"><a href="#cb8-40" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb8-41"><a href="#cb8-41" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD --------------------------------------------</span></span>
+<span id="cb8-42"><a href="#cb8-42" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid</span></span>
+<span id="cb8-43"><a href="#cb8-43" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -9.133  |  p adj = 0.0031  |  [significant]</span></span>
+<span id="cb8-44"><a href="#cb8-44" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid</span></span>
+<span id="cb8-45"><a href="#cb8-45" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -14.267  |  p adj = 0.0000  |  [significant]</span></span>
+<span id="cb8-46"><a href="#cb8-46" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online</span></span>
+<span id="cb8-47"><a href="#cb8-47" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -5.133  |  p adj = 0.1456  |  [not significant]</span></span>
+<span id="cb8-48"><a href="#cb8-48" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb8-49"><a href="#cb8-49" tabindex="-1"></a><span class="co">#&gt;   Note: Tukey HSD controls for family-wise error rate.</span></span>
+<span id="cb8-50"><a href="#cb8-50" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 <div id="two-way-anova" class="section level2">
@@ -650,24 +654,25 @@ scores:</p>
 <span id="cb9-34"><a href="#cb9-34" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
 <span id="cb9-35"><a href="#cb9-35" tabindex="-1"></a><span class="co">#&gt;     Normality (residuals)   : PASSED   (Shapiro-Wilk p = 0.181)</span></span>
 <span id="cb9-36"><a href="#cb9-36" tabindex="-1"></a><span class="co">#&gt;     Equal variances (cells) : PASSED   (Bartlett&#39;s p = 0.104)</span></span>
-<span id="cb9-37"><a href="#cb9-37" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb9-38"><a href="#cb9-38" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb9-39"><a href="#cb9-39" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb9-40"><a href="#cb9-40" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb9-41"><a href="#cb9-41" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb9-42"><a href="#cb9-42" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb9-43"><a href="#cb9-43" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb9-44"><a href="#cb9-44" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb9-45"><a href="#cb9-45" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb9-46"><a href="#cb9-46" tabindex="-1"></a><span class="co">#&gt;   Main effect of method is significant (p = 0.0000).</span></span>
-<span id="cb9-47"><a href="#cb9-47" tabindex="-1"></a><span class="co">#&gt;   Main effect of gender is not significant (p = 0.9761).</span></span>
-<span id="cb9-48"><a href="#cb9-48" tabindex="-1"></a><span class="co">#&gt;   Interaction (method x gender) is not significant (p = 0.3506).</span></span>
-<span id="cb9-49"><a href="#cb9-49" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb9-50"><a href="#cb9-50" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD (method) ------------------------------</span></span>
-<span id="cb9-51"><a href="#cb9-51" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid : diff = -9.133  p adj = 0.0033  [significant]</span></span>
-<span id="cb9-52"><a href="#cb9-52" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid : diff = -14.267  p adj = 0.0000  [significant]</span></span>
-<span id="cb9-53"><a href="#cb9-53" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online : diff = -5.133  p adj = 0.1485  [not significant]</span></span>
-<span id="cb9-54"><a href="#cb9-54" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb9-37"><a href="#cb9-37" tabindex="-1"></a><span class="co">#&gt;     Outliers (residuals)    : PASSED   (no observations with |standardized residual| &gt; 3)</span></span>
+<span id="cb9-38"><a href="#cb9-38" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb9-39"><a href="#cb9-39" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb9-40"><a href="#cb9-40" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb9-41"><a href="#cb9-41" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb9-42"><a href="#cb9-42" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb9-43"><a href="#cb9-43" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb9-44"><a href="#cb9-44" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb9-45"><a href="#cb9-45" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb9-46"><a href="#cb9-46" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb9-47"><a href="#cb9-47" tabindex="-1"></a><span class="co">#&gt;   Main effect of method is significant (p = 0.0000).</span></span>
+<span id="cb9-48"><a href="#cb9-48" tabindex="-1"></a><span class="co">#&gt;   Main effect of gender is not significant (p = 0.9761).</span></span>
+<span id="cb9-49"><a href="#cb9-49" tabindex="-1"></a><span class="co">#&gt;   Interaction (method x gender) is not significant (p = 0.3506).</span></span>
+<span id="cb9-50"><a href="#cb9-50" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb9-51"><a href="#cb9-51" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD (method) ------------------------------</span></span>
+<span id="cb9-52"><a href="#cb9-52" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid : diff = -9.133  p adj = 0.0033  [significant]</span></span>
+<span id="cb9-53"><a href="#cb9-53" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid : diff = -14.267  p adj = 0.0000  [significant]</span></span>
+<span id="cb9-54"><a href="#cb9-54" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online : diff = -5.133  p adj = 0.1485  [not significant]</span></span>
+<span id="cb9-55"><a href="#cb9-55" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 <div id="manova" class="section level2">
@@ -803,21 +808,22 @@ pass/fail outcome:</p>
 <span id="cb12-21"><a href="#cb12-21" tabindex="-1"></a><span class="co">#&gt;     Normality (x)           : PASSED   (Shapiro-Wilk p = 0.282, Pearson only)</span></span>
 <span id="cb12-22"><a href="#cb12-22" tabindex="-1"></a><span class="co">#&gt;     Normality (y)           : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.005, Pearson only, may not be normal)</span></span>
 <span id="cb12-23"><a href="#cb12-23" tabindex="-1"></a><span class="co">#&gt;     Linearity               : </span><span class="al">NOTE</span><span class="co">     (visual inspection is recommended, not testable numerically)</span></span>
-<span id="cb12-24"><a href="#cb12-24" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb12-25"><a href="#cb12-25" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb12-26"><a href="#cb12-26" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb12-27"><a href="#cb12-27" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb12-28"><a href="#cb12-28" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb12-29"><a href="#cb12-29" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb12-30"><a href="#cb12-30" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb12-31"><a href="#cb12-31" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb12-32"><a href="#cb12-32" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb12-33"><a href="#cb12-33" tabindex="-1"></a><span class="co">#&gt;   The correlation is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
-<span id="cb12-34"><a href="#cb12-34" tabindex="-1"></a><span class="co">#&gt;   The relationship between Pre-Test Score and Exam Score is</span></span>
-<span id="cb12-35"><a href="#cb12-35" tabindex="-1"></a><span class="co">#&gt;   negligible and negative (as one variable increases, the other tends to decrease) in direction.</span></span>
-<span id="cb12-36"><a href="#cb12-36" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb12-37"><a href="#cb12-37" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: One or both variables may not be normally distributed. Consider using method = &#39;spearman&#39; instead.</span></span>
-<span id="cb12-38"><a href="#cb12-38" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb12-24"><a href="#cb12-24" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)    : </span><span class="al">NOTE</span><span class="co">     (2 of 180 values outside 1.5 x IQR (Pre-Test Score: 1, Exam Score: 1); inspect these values before relying on the result)</span></span>
+<span id="cb12-25"><a href="#cb12-25" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb12-26"><a href="#cb12-26" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb12-27"><a href="#cb12-27" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb12-28"><a href="#cb12-28" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb12-29"><a href="#cb12-29" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb12-30"><a href="#cb12-30" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb12-31"><a href="#cb12-31" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb12-32"><a href="#cb12-32" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb12-33"><a href="#cb12-33" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb12-34"><a href="#cb12-34" tabindex="-1"></a><span class="co">#&gt;   The correlation is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
+<span id="cb12-35"><a href="#cb12-35" tabindex="-1"></a><span class="co">#&gt;   The relationship between Pre-Test Score and Exam Score is negligible,</span></span>
+<span id="cb12-36"><a href="#cb12-36" tabindex="-1"></a><span class="co">#&gt;   and its direction is negative (as one variable increases, the other tends to decrease).</span></span>
+<span id="cb12-37"><a href="#cb12-37" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb12-38"><a href="#cb12-38" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: One or both variables may not be normally distributed. Consider using method = &#39;spearman&#39; instead.</span></span>
+<span id="cb12-39"><a href="#cb12-39" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <div id="spearman-correlation" class="section level3">
 <h3>Spearman Correlation</h3>
 <div class="sourceCode" id="cb13"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" tabindex="-1"></a>result <span class="ot">&lt;-</span> <span class="fu">cor_interpret</span>(</span>
@@ -828,7 +834,7 @@ pass/fail outcome:</p>
 <span id="cb13-6"><a href="#cb13-6" tabindex="-1"></a>  <span class="at">var2_name =</span> <span class="st">&quot;Exam Score&quot;</span></span>
 <span id="cb13-7"><a href="#cb13-7" tabindex="-1"></a>)</span>
 <span id="cb13-8"><a href="#cb13-8" tabindex="-1"></a><span class="co">#&gt; Warning in cor.test.default(x, y, method = method, conf.level = conf.level):</span></span>
-<span id="cb13-9"><a href="#cb13-9" tabindex="-1"></a><span class="co">#&gt; Cannot compute exact p-value with ties</span></span>
+<span id="cb13-9"><a href="#cb13-9" tabindex="-1"></a><span class="co">#&gt; cannot compute exact p-value with ties</span></span>
 <span id="cb13-10"><a href="#cb13-10" tabindex="-1"></a><span class="fu">print</span>(result)</span>
 <span id="cb13-11"><a href="#cb13-11" tabindex="-1"></a><span class="co">#&gt; </span></span>
 <span id="cb13-12"><a href="#cb13-12" tabindex="-1"></a><span class="co">#&gt; -- statease Correlation Report -----------------------------------</span></span>
@@ -843,19 +849,20 @@ pass/fail outcome:</p>
 <span id="cb13-21"><a href="#cb13-21" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb13-22"><a href="#cb13-22" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
 <span id="cb13-23"><a href="#cb13-23" tabindex="-1"></a><span class="co">#&gt;     Linearity               : </span><span class="al">NOTE</span><span class="co">     (visual inspection is recommended, not testable numerically)</span></span>
-<span id="cb13-24"><a href="#cb13-24" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb13-25"><a href="#cb13-25" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb13-26"><a href="#cb13-26" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb13-27"><a href="#cb13-27" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb13-28"><a href="#cb13-28" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb13-29"><a href="#cb13-29" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb13-30"><a href="#cb13-30" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb13-31"><a href="#cb13-31" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb13-32"><a href="#cb13-32" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb13-33"><a href="#cb13-33" tabindex="-1"></a><span class="co">#&gt;   The correlation is not statistically significant (p = 0.4826 &gt; alpha 0.05).</span></span>
-<span id="cb13-34"><a href="#cb13-34" tabindex="-1"></a><span class="co">#&gt;   The relationship between Pre-Test Score and Exam Score is</span></span>
-<span id="cb13-35"><a href="#cb13-35" tabindex="-1"></a><span class="co">#&gt;   negligible and positive (as one variable increases, the other tends to increase) in direction.</span></span>
-<span id="cb13-36"><a href="#cb13-36" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb13-24"><a href="#cb13-24" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)    : </span><span class="al">NOTE</span><span class="co">     (2 of 180 values outside 1.5 x IQR (Pre-Test Score: 1, Exam Score: 1); inspect these values before relying on the result)</span></span>
+<span id="cb13-25"><a href="#cb13-25" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb13-26"><a href="#cb13-26" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb13-27"><a href="#cb13-27" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb13-28"><a href="#cb13-28" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb13-29"><a href="#cb13-29" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb13-30"><a href="#cb13-30" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb13-31"><a href="#cb13-31" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb13-32"><a href="#cb13-32" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb13-33"><a href="#cb13-33" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb13-34"><a href="#cb13-34" tabindex="-1"></a><span class="co">#&gt;   The correlation is not statistically significant (p = 0.4826 &gt; alpha 0.05).</span></span>
+<span id="cb13-35"><a href="#cb13-35" tabindex="-1"></a><span class="co">#&gt;   The relationship between Pre-Test Score and Exam Score is negligible,</span></span>
+<span id="cb13-36"><a href="#cb13-36" tabindex="-1"></a><span class="co">#&gt;   and its direction is positive (as one variable increases, the other tends to increase).</span></span>
+<span id="cb13-37"><a href="#cb13-37" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 </div>
@@ -892,20 +899,21 @@ pass/fail outcome:</p>
 <span id="cb14-28"><a href="#cb14-28" tabindex="-1"></a><span class="co">#&gt;     Normality (residuals)   : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.006, may not be normal)</span></span>
 <span id="cb14-29"><a href="#cb14-29" tabindex="-1"></a><span class="co">#&gt;     Homoscedasticity        : PASSED   (non-constant variance test p = 0.413)</span></span>
 <span id="cb14-30"><a href="#cb14-30" tabindex="-1"></a><span class="co">#&gt;     Residual independence   : </span><span class="al">WARNING</span><span class="co">  (Durbin-Watson DW = 1.47, p = 0.010, possible autocorrelation)</span></span>
-<span id="cb14-31"><a href="#cb14-31" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb14-32"><a href="#cb14-32" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb14-33"><a href="#cb14-33" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb14-34"><a href="#cb14-34" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb14-35"><a href="#cb14-35" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb14-36"><a href="#cb14-36" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb14-37"><a href="#cb14-37" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb14-38"><a href="#cb14-38" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb14-39"><a href="#cb14-39" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb14-40"><a href="#cb14-40" tabindex="-1"></a><span class="co">#&gt;   The predictor pre_test is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
-<span id="cb14-41"><a href="#cb14-41" tabindex="-1"></a><span class="co">#&gt;   The slope is negative - as pre_test increases by 1 unit, exam_score decreases by 0.005 units.</span></span>
-<span id="cb14-42"><a href="#cb14-42" tabindex="-1"></a><span class="co">#&gt;   R-squared = 0.0000: pre_test explains 0.0% of the</span></span>
-<span id="cb14-43"><a href="#cb14-43" tabindex="-1"></a><span class="co">#&gt;   variance in exam_score (negligible effect).</span></span>
-<span id="cb14-44"><a href="#cb14-44" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb14-31"><a href="#cb14-31" tabindex="-1"></a><span class="co">#&gt;     Outliers (residuals)    : PASSED   (no observations with |standardized residual| &gt; 3)</span></span>
+<span id="cb14-32"><a href="#cb14-32" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb14-33"><a href="#cb14-33" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb14-34"><a href="#cb14-34" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb14-35"><a href="#cb14-35" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb14-36"><a href="#cb14-36" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb14-37"><a href="#cb14-37" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb14-38"><a href="#cb14-38" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb14-39"><a href="#cb14-39" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb14-40"><a href="#cb14-40" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb14-41"><a href="#cb14-41" tabindex="-1"></a><span class="co">#&gt;   The predictor pre_test is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
+<span id="cb14-42"><a href="#cb14-42" tabindex="-1"></a><span class="co">#&gt;   The slope is negative - as pre_test increases by 1 unit, exam_score decreases by 0.005 units.</span></span>
+<span id="cb14-43"><a href="#cb14-43" tabindex="-1"></a><span class="co">#&gt;   R-squared = 0.0000: pre_test explains 0.0% of the</span></span>
+<span id="cb14-44"><a href="#cb14-44" tabindex="-1"></a><span class="co">#&gt;   variance in exam_score (negligible effect).</span></span>
+<span id="cb14-45"><a href="#cb14-45" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 <div id="multiple-linear-regression" class="section level2">
@@ -935,38 +943,39 @@ pass/fail outcome:</p>
 <span id="cb15-22"><a href="#cb15-22" tabindex="-1"></a><span class="co">#&gt;     Normality (residuals)   : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.005, may not be normal)</span></span>
 <span id="cb15-23"><a href="#cb15-23" tabindex="-1"></a><span class="co">#&gt;     Homoscedasticity        : PASSED   (non-constant variance test p = 0.105)</span></span>
 <span id="cb15-24"><a href="#cb15-24" tabindex="-1"></a><span class="co">#&gt;     Residual independence   : </span><span class="al">WARNING</span><span class="co">  (Durbin-Watson DW = 1.48, p = 0.010, possible autocorrelation)</span></span>
-<span id="cb15-25"><a href="#cb15-25" tabindex="-1"></a><span class="co">#&gt;     Multicollinearity (VIF) : PASSED   (max VIF = 1.0, threshold = 5)</span></span>
-<span id="cb15-26"><a href="#cb15-26" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb15-27"><a href="#cb15-27" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb15-28"><a href="#cb15-28" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb15-29"><a href="#cb15-29" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb15-30"><a href="#cb15-30" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb15-31"><a href="#cb15-31" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb15-32"><a href="#cb15-32" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb15-33"><a href="#cb15-33" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb15-34"><a href="#cb15-34" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb15-35"><a href="#cb15-35" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb15-36"><a href="#cb15-36" tabindex="-1"></a><span class="co">#&gt;   pre_test</span></span>
-<span id="cb15-37"><a href="#cb15-37" tabindex="-1"></a><span class="co">#&gt;     Coefficient  : 0.001  (SE = 0.141)</span></span>
-<span id="cb15-38"><a href="#cb15-38" tabindex="-1"></a><span class="co">#&gt;     t-statistic  : 0.008</span></span>
-<span id="cb15-39"><a href="#cb15-39" tabindex="-1"></a><span class="co">#&gt;     p-value      : 0.9936  [not significant]</span></span>
-<span id="cb15-40"><a href="#cb15-40" tabindex="-1"></a><span class="co">#&gt;     95% CI      : [-0.279, 0.282]</span></span>
-<span id="cb15-41"><a href="#cb15-41" tabindex="-1"></a><span class="co">#&gt;     Direction    : positive (b = 0.001)</span></span>
-<span id="cb15-42"><a href="#cb15-42" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb15-43"><a href="#cb15-43" tabindex="-1"></a><span class="co">#&gt;   age</span></span>
-<span id="cb15-44"><a href="#cb15-44" tabindex="-1"></a><span class="co">#&gt;     Coefficient  : 0.093  (SE = 0.447)</span></span>
-<span id="cb15-45"><a href="#cb15-45" tabindex="-1"></a><span class="co">#&gt;     t-statistic  : 0.207</span></span>
-<span id="cb15-46"><a href="#cb15-46" tabindex="-1"></a><span class="co">#&gt;     p-value      : 0.8366  [not significant]</span></span>
-<span id="cb15-47"><a href="#cb15-47" tabindex="-1"></a><span class="co">#&gt;     95% CI      : [-0.796, 0.982]</span></span>
-<span id="cb15-48"><a href="#cb15-48" tabindex="-1"></a><span class="co">#&gt;     Direction    : positive (b = 0.093)</span></span>
-<span id="cb15-49"><a href="#cb15-49" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb15-50"><a href="#cb15-50" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb15-51"><a href="#cb15-51" tabindex="-1"></a><span class="co">#&gt;   The model explains 0.1% of the variance in exam_score</span></span>
-<span id="cb15-52"><a href="#cb15-52" tabindex="-1"></a><span class="co">#&gt;   (R-squared = 0.0005, negligible effect).</span></span>
-<span id="cb15-53"><a href="#cb15-53" tabindex="-1"></a><span class="co">#&gt;   Adjusted R-squared = -0.0225 accounting for</span></span>
-<span id="cb15-54"><a href="#cb15-54" tabindex="-1"></a><span class="co">#&gt;   the number of predictors in the model.</span></span>
-<span id="cb15-55"><a href="#cb15-55" tabindex="-1"></a><span class="co">#&gt;   Non-significant predictors: pre_test, age</span></span>
-<span id="cb15-56"><a href="#cb15-56" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb15-25"><a href="#cb15-25" tabindex="-1"></a><span class="co">#&gt;     Outliers (residuals)    : PASSED   (no observations with |standardized residual| &gt; 3)</span></span>
+<span id="cb15-26"><a href="#cb15-26" tabindex="-1"></a><span class="co">#&gt;     Multicollinearity (VIF) : PASSED   (max VIF = 1.0, threshold = 5)</span></span>
+<span id="cb15-27"><a href="#cb15-27" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb15-28"><a href="#cb15-28" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb15-29"><a href="#cb15-29" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb15-30"><a href="#cb15-30" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb15-31"><a href="#cb15-31" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb15-32"><a href="#cb15-32" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb15-33"><a href="#cb15-33" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb15-34"><a href="#cb15-34" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb15-35"><a href="#cb15-35" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb15-36"><a href="#cb15-36" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb15-37"><a href="#cb15-37" tabindex="-1"></a><span class="co">#&gt;   pre_test</span></span>
+<span id="cb15-38"><a href="#cb15-38" tabindex="-1"></a><span class="co">#&gt;     Coefficient  : 0.001  (SE = 0.141)</span></span>
+<span id="cb15-39"><a href="#cb15-39" tabindex="-1"></a><span class="co">#&gt;     t-statistic  : 0.008</span></span>
+<span id="cb15-40"><a href="#cb15-40" tabindex="-1"></a><span class="co">#&gt;     p-value      : 0.9936  [not significant]</span></span>
+<span id="cb15-41"><a href="#cb15-41" tabindex="-1"></a><span class="co">#&gt;     95% CI      : [-0.279, 0.282]</span></span>
+<span id="cb15-42"><a href="#cb15-42" tabindex="-1"></a><span class="co">#&gt;     Direction    : positive (b = 0.001)</span></span>
+<span id="cb15-43"><a href="#cb15-43" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb15-44"><a href="#cb15-44" tabindex="-1"></a><span class="co">#&gt;   age</span></span>
+<span id="cb15-45"><a href="#cb15-45" tabindex="-1"></a><span class="co">#&gt;     Coefficient  : 0.093  (SE = 0.447)</span></span>
+<span id="cb15-46"><a href="#cb15-46" tabindex="-1"></a><span class="co">#&gt;     t-statistic  : 0.207</span></span>
+<span id="cb15-47"><a href="#cb15-47" tabindex="-1"></a><span class="co">#&gt;     p-value      : 0.8366  [not significant]</span></span>
+<span id="cb15-48"><a href="#cb15-48" tabindex="-1"></a><span class="co">#&gt;     95% CI      : [-0.796, 0.982]</span></span>
+<span id="cb15-49"><a href="#cb15-49" tabindex="-1"></a><span class="co">#&gt;     Direction    : positive (b = 0.093)</span></span>
+<span id="cb15-50"><a href="#cb15-50" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb15-51"><a href="#cb15-51" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb15-52"><a href="#cb15-52" tabindex="-1"></a><span class="co">#&gt;   The model explains 0.1% of the variance in exam_score</span></span>
+<span id="cb15-53"><a href="#cb15-53" tabindex="-1"></a><span class="co">#&gt;   (R-squared = 0.0005, negligible effect).</span></span>
+<span id="cb15-54"><a href="#cb15-54" tabindex="-1"></a><span class="co">#&gt;   Adjusted R-squared = -0.0225 accounting for</span></span>
+<span id="cb15-55"><a href="#cb15-55" tabindex="-1"></a><span class="co">#&gt;   the number of predictors in the model.</span></span>
+<span id="cb15-56"><a href="#cb15-56" tabindex="-1"></a><span class="co">#&gt;   Non-significant predictors: pre_test, age</span></span>
+<span id="cb15-57"><a href="#cb15-57" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <hr />
 </div>
 <div id="logistic-regression" class="section level2">
@@ -976,11 +985,11 @@ pass/fail outcome:</p>
 <span id="cb16-2"><a href="#cb16-2" tabindex="-1"></a>  passed <span class="sc">~</span> pre_test <span class="sc">+</span> age,</span>
 <span id="cb16-3"><a href="#cb16-3" tabindex="-1"></a>  <span class="at">data =</span> tutorial_data</span>
 <span id="cb16-4"><a href="#cb16-4" tabindex="-1"></a>)</span>
-<span id="cb16-5"><a href="#cb16-5" tabindex="-1"></a><span class="co">#&gt; Waiting for profiling to be done...</span></span>
-<span id="cb16-6"><a href="#cb16-6" tabindex="-1"></a><span class="fu">print</span>(result)</span>
-<span id="cb16-7"><a href="#cb16-7" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb16-8"><a href="#cb16-8" tabindex="-1"></a><span class="co">#&gt; -- statease Logistic Regression Report --------------------------</span></span>
-<span id="cb16-9"><a href="#cb16-9" tabindex="-1"></a><span class="co">#&gt;   Outcome      : passed</span></span>
+<span id="cb16-5"><a href="#cb16-5" tabindex="-1"></a><span class="fu">print</span>(result)</span>
+<span id="cb16-6"><a href="#cb16-6" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb16-7"><a href="#cb16-7" tabindex="-1"></a><span class="co">#&gt; -- statease Logistic Regression Report --------------------------</span></span>
+<span id="cb16-8"><a href="#cb16-8" tabindex="-1"></a><span class="co">#&gt;   Outcome      : passed</span></span>
+<span id="cb16-9"><a href="#cb16-9" tabindex="-1"></a><span class="co">#&gt;   Event modeled: 1 (compared with 0)</span></span>
 <span id="cb16-10"><a href="#cb16-10" tabindex="-1"></a><span class="co">#&gt;   Predictors   : pre_test, age</span></span>
 <span id="cb16-11"><a href="#cb16-11" tabindex="-1"></a><span class="co">#&gt;   N            : 90</span></span>
 <span id="cb16-12"><a href="#cb16-12" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
@@ -1044,14 +1053,14 @@ pass/fail outcome:</p>
 <span id="cb17-10"><a href="#cb17-10" tabindex="-1"></a><span class="co">#&gt;   Group 2      : n = 45  |  Median = 75.00</span></span>
 <span id="cb17-11"><a href="#cb17-11" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb17-12"><a href="#cb17-12" tabindex="-1"></a><span class="co">#&gt;   W statistic  : 1026.500</span></span>
-<span id="cb17-13"><a href="#cb17-13" tabindex="-1"></a><span class="co">#&gt;   p-value      : 0.9132</span></span>
+<span id="cb17-13"><a href="#cb17-13" tabindex="-1"></a><span class="co">#&gt;   p-value      : 0.9120</span></span>
 <span id="cb17-14"><a href="#cb17-14" tabindex="-1"></a><span class="co">#&gt;   95% CI      : [-5.000, 5.000]</span></span>
-<span id="cb17-15"><a href="#cb17-15" tabindex="-1"></a><span class="co">#&gt;   Effect size  : 0.011 (negligible)</span></span>
+<span id="cb17-15"><a href="#cb17-15" tabindex="-1"></a><span class="co">#&gt;   Effect size  : 0.012 (negligible)</span></span>
 <span id="cb17-16"><a href="#cb17-16" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb17-17"><a href="#cb17-17" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
 <span id="cb17-18"><a href="#cb17-18" tabindex="-1"></a><span class="co">#&gt;     Sample size (Group 1)   : </span><span class="al">NOTE</span><span class="co">     (n = 45)</span></span>
 <span id="cb17-19"><a href="#cb17-19" tabindex="-1"></a><span class="co">#&gt;     Sample size (Group 2)   : </span><span class="al">NOTE</span><span class="co">     (n = 45)</span></span>
-<span id="cb17-20"><a href="#cb17-20" tabindex="-1"></a><span class="co">#&gt;     Test method used        : </span><span class="al">NOTE</span><span class="co">     (Wilcoxon rank sum test with continuity correction)</span></span>
+<span id="cb17-20"><a href="#cb17-20" tabindex="-1"></a><span class="co">#&gt;     Test method used        : </span><span class="al">NOTE</span><span class="co">     (Wilcoxon rank sum exact test)</span></span>
 <span id="cb17-21"><a href="#cb17-21" tabindex="-1"></a><span class="co">#&gt;     Independence            : </span><span class="al">NOTE</span><span class="co">     (assumed from study design, not testable from data)</span></span>
 <span id="cb17-22"><a href="#cb17-22" tabindex="-1"></a><span class="co">#&gt; </span></span>
 <span id="cb17-23"><a href="#cb17-23" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: These are contextual notes rather than pass/fail checks.</span></span>
@@ -1060,9 +1069,9 @@ pass/fail outcome:</p>
 <span id="cb17-26"><a href="#cb17-26" tabindex="-1"></a><span class="co">#&gt;   package.</span></span>
 <span id="cb17-27"><a href="#cb17-27" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb17-28"><a href="#cb17-28" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb17-29"><a href="#cb17-29" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.9132 &gt; alpha 0.05).</span></span>
+<span id="cb17-29"><a href="#cb17-29" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.9120 &gt; alpha 0.05).</span></span>
 <span id="cb17-30"><a href="#cb17-30" tabindex="-1"></a><span class="co">#&gt;   Values in Group 2 appear stochastically greater than values in Group 1. (Reported medians: Group 1 = 74.00, Group 2 = 75.00)</span></span>
-<span id="cb17-31"><a href="#cb17-31" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (r = 0.011).</span></span>
+<span id="cb17-31"><a href="#cb17-31" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (r = 0.012).</span></span>
 <span id="cb17-32"><a href="#cb17-32" tabindex="-1"></a><span class="co">#&gt;   Note: Mann-Whitney tests stochastic superiority,</span></span>
 <span id="cb17-33"><a href="#cb17-33" tabindex="-1"></a><span class="co">#&gt;   not differences in medians.</span></span>
 <span id="cb17-34"><a href="#cb17-34" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
@@ -1085,7 +1094,7 @@ pass/fail outcome:</p>
 <span id="cb18-13"><a href="#cb18-13" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb18-14"><a href="#cb18-14" tabindex="-1"></a><span class="co">#&gt;   V statistic  : 3711.500</span></span>
 <span id="cb18-15"><a href="#cb18-15" tabindex="-1"></a><span class="co">#&gt;   p-value      : 0.0000</span></span>
-<span id="cb18-16"><a href="#cb18-16" tabindex="-1"></a><span class="co">#&gt;   95% CI      : [14.000, 20.500]</span></span>
+<span id="cb18-16"><a href="#cb18-16" tabindex="-1"></a><span class="co">#&gt;   95% CI      : [14.000, 20.000]</span></span>
 <span id="cb18-17"><a href="#cb18-17" tabindex="-1"></a><span class="co">#&gt;   Effect size  : 0.737 (large)</span></span>
 <span id="cb18-18"><a href="#cb18-18" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
 <span id="cb18-19"><a href="#cb18-19" tabindex="-1"></a><span class="co">#&gt;   Assumption Checks:</span></span>
@@ -1233,20 +1242,21 @@ use!</p>
 <span id="cb22-21"><a href="#cb22-21" tabindex="-1"></a><span class="co">#&gt;     Normality (x)         : PASSED   (Shapiro-Wilk p = 0.050)</span></span>
 <span id="cb22-22"><a href="#cb22-22" tabindex="-1"></a><span class="co">#&gt;     Normality (y)         : PASSED   (Shapiro-Wilk p = 0.156)</span></span>
 <span id="cb22-23"><a href="#cb22-23" tabindex="-1"></a><span class="co">#&gt;     Equal variances       : PASSED   (F-test p = 0.937)</span></span>
-<span id="cb22-24"><a href="#cb22-24" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb22-25"><a href="#cb22-25" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb22-26"><a href="#cb22-26" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb22-27"><a href="#cb22-27" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb22-28"><a href="#cb22-28" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb22-29"><a href="#cb22-29" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb22-30"><a href="#cb22-30" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb22-31"><a href="#cb22-31" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb22-32"><a href="#cb22-32" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb22-33"><a href="#cb22-33" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.979 &gt; alpha 0.05).</span></span>
-<span id="cb22-34"><a href="#cb22-34" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.13 vs 72.07).</span></span>
-<span id="cb22-35"><a href="#cb22-35" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.006).</span></span>
-<span id="cb22-36"><a href="#cb22-36" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between -4.964 and 5.097.</span></span>
-<span id="cb22-37"><a href="#cb22-37" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb22-24"><a href="#cb22-24" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)  : </span><span class="al">NOTE</span><span class="co">     (1 of 90 values outside 1.5 x IQR (y: 1); inspect these values before relying on the result)</span></span>
+<span id="cb22-25"><a href="#cb22-25" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb22-26"><a href="#cb22-26" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb22-27"><a href="#cb22-27" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb22-28"><a href="#cb22-28" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb22-29"><a href="#cb22-29" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb22-30"><a href="#cb22-30" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb22-31"><a href="#cb22-31" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb22-32"><a href="#cb22-32" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb22-33"><a href="#cb22-33" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb22-34"><a href="#cb22-34" tabindex="-1"></a><span class="co">#&gt;   The result is not statistically significant (p = 0.979 &gt; alpha 0.05).</span></span>
+<span id="cb22-35"><a href="#cb22-35" tabindex="-1"></a><span class="co">#&gt;   Group 1 had a higher mean (72.13 vs 72.07).</span></span>
+<span id="cb22-36"><a href="#cb22-36" tabindex="-1"></a><span class="co">#&gt;   Effect size is negligible (d = 0.006).</span></span>
+<span id="cb22-37"><a href="#cb22-37" tabindex="-1"></a><span class="co">#&gt;   95% CI: true difference lies between -4.964 and 5.097.</span></span>
+<span id="cb22-38"><a href="#cb22-38" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <div class="sourceCode" id="cb23"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" tabindex="-1"></a><span class="co"># Auto ANOVA</span></span>
 <span id="cb23-2"><a href="#cb23-2" tabindex="-1"></a><span class="fu">analyze</span>(<span class="at">formula =</span> exam_score <span class="sc">~</span> method, <span class="at">data =</span> tutorial_data)</span>
 <span id="cb23-3"><a href="#cb23-3" tabindex="-1"></a><span class="co">#&gt; [statease] 3+ groups detected -&gt; Running One-Way ANOVA</span></span>
@@ -1270,30 +1280,31 @@ use!</p>
 <span id="cb23-21"><a href="#cb23-21" tabindex="-1"></a><span class="co">#&gt;     Normality (Group: Online): PASSED   (Shapiro-Wilk p = 0.074)</span></span>
 <span id="cb23-22"><a href="#cb23-22" tabindex="-1"></a><span class="co">#&gt;     Normality (Group: Traditional): PASSED   (Shapiro-Wilk p = 0.340)</span></span>
 <span id="cb23-23"><a href="#cb23-23" tabindex="-1"></a><span class="co">#&gt;     Equal variances         : </span><span class="al">WARNING</span><span class="co">  (Bartlett&#39;s p = 0.042 (unequal variances))</span></span>
-<span id="cb23-24"><a href="#cb23-24" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb23-25"><a href="#cb23-25" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb23-26"><a href="#cb23-26" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb23-27"><a href="#cb23-27" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb23-28"><a href="#cb23-28" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb23-29"><a href="#cb23-29" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb23-30"><a href="#cb23-30" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb23-31"><a href="#cb23-31" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb23-32"><a href="#cb23-32" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb23-33"><a href="#cb23-33" tabindex="-1"></a><span class="co">#&gt;   The overall ANOVA result is statistically significant (p = 0.0000 &lt; alpha 0.05).</span></span>
-<span id="cb23-34"><a href="#cb23-34" tabindex="-1"></a><span class="co">#&gt;   Group differences explain 24.7% of variance</span></span>
-<span id="cb23-35"><a href="#cb23-35" tabindex="-1"></a><span class="co">#&gt;   (eta^2 = 0.2470, large effect).</span></span>
-<span id="cb23-36"><a href="#cb23-36" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: Bartlett&#39;s test suggests unequal variances (p = 0.0421).</span></span>
-<span id="cb23-37"><a href="#cb23-37" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb23-38"><a href="#cb23-38" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD --------------------------------------------</span></span>
-<span id="cb23-39"><a href="#cb23-39" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid</span></span>
-<span id="cb23-40"><a href="#cb23-40" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -9.133  |  p adj = 0.0031  |  [significant]</span></span>
-<span id="cb23-41"><a href="#cb23-41" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid</span></span>
-<span id="cb23-42"><a href="#cb23-42" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -14.267  |  p adj = 0.0000  |  [significant]</span></span>
-<span id="cb23-43"><a href="#cb23-43" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online</span></span>
-<span id="cb23-44"><a href="#cb23-44" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -5.133  |  p adj = 0.1456  |  [not significant]</span></span>
-<span id="cb23-45"><a href="#cb23-45" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb23-46"><a href="#cb23-46" tabindex="-1"></a><span class="co">#&gt;   Note: Tukey HSD controls for family-wise error rate.</span></span>
-<span id="cb23-47"><a href="#cb23-47" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb23-24"><a href="#cb23-24" tabindex="-1"></a><span class="co">#&gt;     Outliers (1.5 x IQR)    : </span><span class="al">NOTE</span><span class="co">     (2 of 90 values outside 1.5 x IQR (Online: 1, Traditional: 1); inspect these values before relying on the result)</span></span>
+<span id="cb23-25"><a href="#cb23-25" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb23-26"><a href="#cb23-26" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb23-27"><a href="#cb23-27" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb23-28"><a href="#cb23-28" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb23-29"><a href="#cb23-29" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb23-30"><a href="#cb23-30" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb23-31"><a href="#cb23-31" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb23-32"><a href="#cb23-32" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb23-33"><a href="#cb23-33" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb23-34"><a href="#cb23-34" tabindex="-1"></a><span class="co">#&gt;   The overall ANOVA result is statistically significant (p = 0.0000 &lt; alpha 0.05).</span></span>
+<span id="cb23-35"><a href="#cb23-35" tabindex="-1"></a><span class="co">#&gt;   Group differences explain 24.7% of variance</span></span>
+<span id="cb23-36"><a href="#cb23-36" tabindex="-1"></a><span class="co">#&gt;   (eta^2 = 0.2470, large effect).</span></span>
+<span id="cb23-37"><a href="#cb23-37" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">WARNING</span><span class="co">: Bartlett&#39;s test suggests unequal variances (p = 0.0421).</span></span>
+<span id="cb23-38"><a href="#cb23-38" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb23-39"><a href="#cb23-39" tabindex="-1"></a><span class="co">#&gt; -- Post-Hoc Tukey HSD --------------------------------------------</span></span>
+<span id="cb23-40"><a href="#cb23-40" tabindex="-1"></a><span class="co">#&gt;   Online-Hybrid</span></span>
+<span id="cb23-41"><a href="#cb23-41" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -9.133  |  p adj = 0.0031  |  [significant]</span></span>
+<span id="cb23-42"><a href="#cb23-42" tabindex="-1"></a><span class="co">#&gt;   Traditional-Hybrid</span></span>
+<span id="cb23-43"><a href="#cb23-43" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -14.267  |  p adj = 0.0000  |  [significant]</span></span>
+<span id="cb23-44"><a href="#cb23-44" tabindex="-1"></a><span class="co">#&gt;   Traditional-Online</span></span>
+<span id="cb23-45"><a href="#cb23-45" tabindex="-1"></a><span class="co">#&gt;     Mean diff = -5.133  |  p adj = 0.1456  |  [not significant]</span></span>
+<span id="cb23-46"><a href="#cb23-46" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb23-47"><a href="#cb23-47" tabindex="-1"></a><span class="co">#&gt;   Note: Tukey HSD controls for family-wise error rate.</span></span>
+<span id="cb23-48"><a href="#cb23-48" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <div class="sourceCode" id="cb24"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" tabindex="-1"></a><span class="co"># Auto non-parametric</span></span>
 <span id="cb24-2"><a href="#cb24-2" tabindex="-1"></a><span class="fu">analyze</span>(</span>
 <span id="cb24-3"><a href="#cb24-3" tabindex="-1"></a>  <span class="at">formula  =</span> exam_score <span class="sc">~</span> method,</span>
@@ -1371,20 +1382,21 @@ use!</p>
 <span id="cb25-26"><a href="#cb25-26" tabindex="-1"></a><span class="co">#&gt;     Normality (residuals)   : </span><span class="al">WARNING</span><span class="co">  (Shapiro-Wilk p = 0.006, may not be normal)</span></span>
 <span id="cb25-27"><a href="#cb25-27" tabindex="-1"></a><span class="co">#&gt;     Homoscedasticity        : PASSED   (non-constant variance test p = 0.413)</span></span>
 <span id="cb25-28"><a href="#cb25-28" tabindex="-1"></a><span class="co">#&gt;     Residual independence   : </span><span class="al">WARNING</span><span class="co">  (Durbin-Watson DW = 1.47, p = 0.010, possible autocorrelation)</span></span>
-<span id="cb25-29"><a href="#cb25-29" tabindex="-1"></a><span class="co">#&gt; </span></span>
-<span id="cb25-30"><a href="#cb25-30" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
-<span id="cb25-31"><a href="#cb25-31" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
-<span id="cb25-32"><a href="#cb25-32" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
-<span id="cb25-33"><a href="#cb25-33" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
-<span id="cb25-34"><a href="#cb25-34" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
-<span id="cb25-35"><a href="#cb25-35" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
-<span id="cb25-36"><a href="#cb25-36" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
-<span id="cb25-37"><a href="#cb25-37" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
-<span id="cb25-38"><a href="#cb25-38" tabindex="-1"></a><span class="co">#&gt;   The predictor pre_test is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
-<span id="cb25-39"><a href="#cb25-39" tabindex="-1"></a><span class="co">#&gt;   The slope is negative - as pre_test increases by 1 unit, exam_score decreases by 0.005 units.</span></span>
-<span id="cb25-40"><a href="#cb25-40" tabindex="-1"></a><span class="co">#&gt;   R-squared = 0.0000: pre_test explains 0.0% of the</span></span>
-<span id="cb25-41"><a href="#cb25-41" tabindex="-1"></a><span class="co">#&gt;   variance in exam_score (negligible effect).</span></span>
-<span id="cb25-42"><a href="#cb25-42" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
+<span id="cb25-29"><a href="#cb25-29" tabindex="-1"></a><span class="co">#&gt;     Outliers (residuals)    : PASSED   (no observations with |standardized residual| &gt; 3)</span></span>
+<span id="cb25-30"><a href="#cb25-30" tabindex="-1"></a><span class="co">#&gt; </span></span>
+<span id="cb25-31"><a href="#cb25-31" tabindex="-1"></a><span class="co">#&gt;   </span><span class="al">NOTE</span><span class="co">: Assumption checks are diagnostic tools and may be</span></span>
+<span id="cb25-32"><a href="#cb25-32" tabindex="-1"></a><span class="co">#&gt;   influenced by sample size and other characteristics of the</span></span>
+<span id="cb25-33"><a href="#cb25-33" tabindex="-1"></a><span class="co">#&gt;   data. Passing a check does not prove that an assumption is</span></span>
+<span id="cb25-34"><a href="#cb25-34" tabindex="-1"></a><span class="co">#&gt;   satisfied, and a warning does not automatically invalidate</span></span>
+<span id="cb25-35"><a href="#cb25-35" tabindex="-1"></a><span class="co">#&gt;   the analysis. Interpret these results alongside your</span></span>
+<span id="cb25-36"><a href="#cb25-36" tabindex="-1"></a><span class="co">#&gt;   knowledge of the data.</span></span>
+<span id="cb25-37"><a href="#cb25-37" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span>
+<span id="cb25-38"><a href="#cb25-38" tabindex="-1"></a><span class="co">#&gt;   Interpretation:</span></span>
+<span id="cb25-39"><a href="#cb25-39" tabindex="-1"></a><span class="co">#&gt;   The predictor pre_test is not statistically significant (p = 0.9720 &gt; alpha 0.05).</span></span>
+<span id="cb25-40"><a href="#cb25-40" tabindex="-1"></a><span class="co">#&gt;   The slope is negative - as pre_test increases by 1 unit, exam_score decreases by 0.005 units.</span></span>
+<span id="cb25-41"><a href="#cb25-41" tabindex="-1"></a><span class="co">#&gt;   R-squared = 0.0000: pre_test explains 0.0% of the</span></span>
+<span id="cb25-42"><a href="#cb25-42" tabindex="-1"></a><span class="co">#&gt;   variance in exam_score (negligible effect).</span></span>
+<span id="cb25-43"><a href="#cb25-43" tabindex="-1"></a><span class="co">#&gt; -----------------------------------------------------------------</span></span></code></pre></div>
 <div class="sourceCode" id="cb26"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" tabindex="-1"></a><span class="co"># Auto MANOVA</span></span>
 <span id="cb26-2"><a href="#cb26-2" tabindex="-1"></a><span class="fu">analyze</span>(</span>
 <span id="cb26-3"><a href="#cb26-3" tabindex="-1"></a>  <span class="at">formula =</span> <span class="fu">cbind</span>(exam_score, pre_test) <span class="sc">~</span> method,</span>
